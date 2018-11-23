@@ -1,0 +1,4 @@
+-Napravljena je kockica koja ce se kretati po već iscrtanom gridu. Ima mogućnost kretanja levo, desno (po x osi) i gore dole (po z osi). Njena uloga je da crta četvorouglove (pritiskom space-a na tastaturi biraju se tačke četvorougla) koji treba da predstavljaju delove mozaika. Pritiskom tastera r,y,g i b korisnik može da promeni boju četvorouglova u crvenu, žutu, zelenu ili plavu. Kockica ne sme da predje granice grida. 
+(Korišćena je pomoć interneta https://www.youtube.com/watch?v=exQ43PFWJBU)
+-Pomeranje iscrtavanja četvorouglova van grida i njihovo spuštanje na grid. Crtanje drugačijeg oblika po kome može kockica da se kreće i da iscrtava četvorouglove
+- Slike su u prilogu sa kodom
