@@ -1,3 +1,3 @@
 * Postaljena je još jedna scena sa dodatnom mogućnošću kretanja na x, y i z ravni. U prvoj sceni kvadrati se crtaju na nivou iznad ravni i pritiskom na taster 'o' kvadrat se spušta na ravan i po želji se menja boja. Uvedena je i paleta boja na dodatnim tasterima i moguća je kombinacija crvene, zelene i plave. Kada se prelazi iz jedne scene u drugu brišu se svi kvadrati koji su pre toga napravljeni. 
 * Promena pogleda na figure.
-* Video zapis i slike ekrana su u folderu sa kodom
+* Slike ekrana su u folderu sa kodom
