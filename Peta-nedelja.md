@@ -1,0 +1,3 @@
+- Postavljena je kamera koja moze da se pomera pokretanjem misa. Ova kamera je u sustini rotiranje cele scene za odredjen broj stepeni. Pritiskom strelica na tastaturi scena se translira. 
+-Rad sa materijalima i dodatna dorada kamere.
+-Snimak svcene je sa kodom
