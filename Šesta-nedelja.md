@@ -1,0 +1,2 @@
+*Postavljanje tektura u projekt. Postavljena je pozadina na pocetnom ekranu i pritiskom na jedan od brojeva na tastaturi 1,2 ili 3 postavlja se odabrana scena. Poigravala sam se sa prozirnostima kvadrata, delimično je uspelo, nisam dobila efekat koji sam htela. Neki kvadrati se i dalje prozirni, ali ne izgleda napadno, boje se uklapaju. Ubačena je i 3. scena koja služi za gledanje dobijenog oblika i posle toga se brišu kvadrati.
+*Slike su u folderu sa kodom
